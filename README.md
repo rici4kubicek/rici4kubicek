@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 - 🔭 I’m currently working in two companies:
   - Eledio - [web](https://www.eledio.com), [@Eledio](https://github.com/Eledio)
   - Elekon - [web](https://www.mobatime.cz)
-- I'm an embdeded programmer in the following languages:
+- I'm an embedded programmer in the following languages:
   
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
 
