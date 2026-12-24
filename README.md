@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+- 🌐 My website: [richardkubicek.com](https://richardkubicek.com)
 - 🔭 I’m currently working in two companies:
   - Eledio - [web](https://www.eledio.com), [@Eledio](https://github.com/Eledio)
   - Elekon - [web](https://www.mobatime.cz)
